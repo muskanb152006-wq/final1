@@ -1,0 +1,40 @@
+body {
+  text-align: center;
+  font-family: Arial;
+  color: white;
+  overflow-x: hidden;
+
+  /* 🌈 Animated Romantic Background */
+  background: linear-gradient(-45deg, #0f0c29, #302b63, #ff4b91, #ff9a9e);
+  background-size: 400% 400%;
+  animation: gradientMove 10s ease infinite;
+}
+
+@keyframes gradientMove {
+  0% {background-position: 0% 50%;}
+  50% {background-position: 100% 50%;}
+  100% {background-position: 0% 50%;}
+}
+
+.box {
+  margin-top: 150px;
+}
+
+button {
+  padding: 10px 20px;
+  border-radius: 20px;
+  border: none;
+  margin: 10px;
+  cursor: pointer;
+}
+
+/* 💖 HEARTS */
+.heart {
+  position: fixed;
+  animation: floatUp 5s linear;
+}
+
+@keyframes floatUp {
+  from {transform: translateY(0); opacity: 1;}
+  to {transform: translateY(-120vh); opacity: 0;}
+}
